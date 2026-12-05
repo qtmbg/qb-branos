@@ -31,6 +31,7 @@ export const URLS = [
   { path: '/atelier',                      file: 'atelier.html',                      priority: '0.8', changefreq: 'monthly', tier: 'explain' },
   { path: '/payment.html',                 file: 'payment.html',                      priority: '0.8', changefreq: 'monthly', tier: 'commerce' },
   { path: '/what-is-quantum-branding',     file: 'what-is-quantum-branding.html',     priority: '0.9', changefreq: 'monthly', tier: 'explain' },
+  { path: '/what-is-brandos',              file: 'what-is-brandos.html',              priority: '0.9', changefreq: 'monthly', tier: 'explain' },
   { path: '/ai-brand-operating-system',    file: 'ai-brand-operating-system.html',    priority: '0.9', changefreq: 'monthly', tier: 'explain' },
 
   // Tier 3. Editorial. The answer surface Copilot reads from.
