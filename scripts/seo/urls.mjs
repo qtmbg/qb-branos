@@ -32,6 +32,7 @@ export const URLS = [
   { path: '/payment.html',                 file: 'payment.html',                      priority: '0.8', changefreq: 'monthly', tier: 'commerce' },
   { path: '/what-is-quantum-branding',     file: 'what-is-quantum-branding.html',     priority: '0.9', changefreq: 'monthly', tier: 'explain' },
   { path: '/what-is-brandos',              file: 'what-is-brandos.html',              priority: '0.9', changefreq: 'monthly', tier: 'explain' },
+  { path: '/brandos-compared',             file: 'brandos-compared.html',             priority: '0.9', changefreq: 'monthly', tier: 'explain' },
   { path: '/ai-brand-operating-system',    file: 'ai-brand-operating-system.html',    priority: '0.9', changefreq: 'monthly', tier: 'explain' },
 
   // Tier 3. Editorial. The answer surface Copilot reads from.
@@ -41,6 +42,7 @@ export const URLS = [
   { path: '/blog/the-four-doors',              file: 'blog/the-four-doors.html',               priority: '0.7', changefreq: 'monthly', tier: 'editorial' },
   { path: '/blog/six-phases-idea-to-orbit',    file: 'blog/six-phases-idea-to-orbit.html',     priority: '0.7', changefreq: 'monthly', tier: 'editorial' },
   { path: '/blog/brand-diagnostic-tool',       file: 'blog/brand-diagnostic-tool.html',       priority: '0.8', changefreq: 'monthly', tier: 'editorial' },
+  { path: '/blog/brand-diagnostic-cost',       file: 'blog/brand-diagnostic-cost.html',       priority: '0.8', changefreq: 'monthly', tier: 'editorial' },
 
   // Tier 4. Phase 01, Discovery.
   { path: '/the-profiles.html',            file: 'the-profiles.html',                 priority: '0.7', changefreq: 'monthly', tier: 'tool' },
