@@ -193,7 +193,7 @@ console.log('\n6 · the seven pages are off every public surface');
   const urls = readFileSync(new URL('../../scripts/seo/urls.mjs', import.meta.url), 'utf8');
   for (const page of PARKED_PAGES) {
     const slug = page.replace(/\.html$/, '');
-    if (new RegExp(`['"\`/]${slug}['"\`]`).test(urls)) {
+    if (new RegExp(`['"\`/]${slug}(\\.html)?['"\`]`).test(urls)) {
       fail(`scripts/seo/urls.mjs still lists ${slug}`);
     }
   }
